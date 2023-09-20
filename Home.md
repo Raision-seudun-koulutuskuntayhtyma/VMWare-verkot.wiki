@@ -12,10 +12,21 @@ DHCP (Dynamic Host Configuration Protocol) on palvelu ja protokolla määritys s
 Nykyisin ei ole tarvetta jakaa verkko- ja koneosaa pisteen kohdalta (8 bitin välein), vaan jakaminen voidaan tehdä vapaasti välillä 2 - 
  30 bittiä. Tällöin puhutaan ns. CIDR-merkinnästä (Classless Inter Domain Routing) tai luokattomista IP-osoitteista. Maski määritellään verkko-osaan kuuluvien bittien määrän perusteella, virtuaalikoneemme tapauksessa se olisi `192.168.196.128/24`.
 
-Esimerkkejä verkkopeitteistä
+Esimerkkejä verkkopeitteistä:
 
 | IP-osoite | Perinteinen maski | CIDR-maski | Verkko-osa (net) | Kone-osa (host) | Max konemäärä / verkko
 |---|---|---|---|---|---|
 192.168.196.128 | 255.255.255.0 | 24 | 192.168.196 | 128 | 254
 172.16.184.250 | 255.255.0.0 | 16 | 172.16 | 184.250 | 65534
 10.54.27.144 | 255.0.0.0 | 8 | 10 | 54.27.144 | 16 miljoonaa
+
+Alunperin verkkopeitettä ei tarvittu, vaan IP-osoitteen ensimmäisestä oktetista voitiin päätellä verkko- ja koneosien välinen raja. Kyseessä ovat ns. luokalliset osoitteet (class based addressing scheme).
+
+* A-luokka 1 - 127 16 miljoonaa konetta / verkko, järjetön määrä yhteen verkkoon
+* B-Luokka 128 - 191, 65 tuhatta konetta / verkko, edelleen liian suuri määrä koneita yhteen verkkoon
+* C-luokka 192 - 223, 254 konetta / verkko, useimille suuryrityksille liian pieni
+* D-luokka 224 -239, ryhmälähetysosoitteet (multicast group)
+* E-luokka 240 - 255, kokeilut ja kehitysprojektit (experimental)
+
+> 😄 Ja ymmärsivät aikoinaan varata oman koneen sisäiseen liikenteeseen viimeisen A-luokan. Windows-koneiden reititystaulussa ohjataan kaikki 127-alkuisiin osoitteisiin liikenteen yhteen  **loopback**-osoitteeseen `127.0.0.1` eli vedettiin 16 miljoonaa osoitetaa kankkulankaivoon.
+
