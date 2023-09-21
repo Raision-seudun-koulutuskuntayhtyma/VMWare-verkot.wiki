@@ -92,8 +92,11 @@ Ikkunasta näkyvät käytössä olevat verkot:
 * VMNet1 HostOnly: virtuaalikoneet voivat liikennöidä keskenään sekä todellisen tietokoneen kanssa, ei internet-yhteyttä
 * VMNet8 NAT: Kuten edellinen, mutta internet-yhteys NAT-palvelimen kautta, mahdollista myös määritella staattisia asetuksia (port forwarding)
 
-![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/VMWare-verkot/assets/24242044/52f30e19-442a-4548-b9f6-ca46177206f5)
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/VMWare-verkot/assets/24242044/85ad8e32-82ea-4f75-ace4-15848a4fe4c0)
 
+1. Avaa NAT asetukset
+2. Lisää staattinen NAT (port forwarding)
+3. Määrittele oikean koneen portti (host) ja virtuaalikoneen IP ja portti
 
 
 
