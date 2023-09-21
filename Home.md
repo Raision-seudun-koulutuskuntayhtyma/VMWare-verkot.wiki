@@ -73,3 +73,6 @@ NAT-palvelin muuttaa lähiverkon sisällä käytettävät yksityiset IP-osoittee
 
 ![Kotiverkko](https://github.com/Raision-seudun-koulutuskuntayhtyma/VMWare-verkot/assets/24242044/cea2f1ce-1ec1-4dc7-a7b5-44079e087919)
 
+Edellisessä kuvassa on tyypillisen kodin tai pienyrityksen verkko. Tietokoneissa käytetään intranet-osoitteita. Reitittimessä on operaattorilta saatu julkinen IP-osoite. Kun työasema lähettää dataa internettiin lähettäjän IP-osoitteen tilalle pannaan reitittimen julkinen IP-osoite. Laitteiden NAT-palvelu on oikeasti NAPT- (Network Address and Port Translation) tai PAT-prosessi (Port Address Translation)
+
+Lisää NAT:n toiminnasta löytyy [https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/wiki](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/wiki)
