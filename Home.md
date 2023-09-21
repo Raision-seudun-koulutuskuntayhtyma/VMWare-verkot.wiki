@@ -76,3 +76,24 @@ NAT-palvelin muuttaa lähiverkon sisällä käytettävät yksityiset IP-osoittee
 Edellisessä kuvassa on tyypillisen kodin tai pienyrityksen verkko. Tietokoneissa käytetään intranet-osoitteita. Reitittimessä on operaattorilta saatu julkinen IP-osoite. Kun työasema lähettää dataa internettiin lähettäjän IP-osoitteen tilalle pannaan reitittimen julkinen IP-osoite. Laitteiden NAT-palvelu on oikeasti NAPT- (Network Address and Port Translation) tai PAT-prosessi (Port Address Translation)
 
 Lisää NAT:n toiminnasta löytyy [https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/wiki](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/wiki)
+
+# Verkkoasetusten muuttaminen VMWaressa
+VMWare Workstation -ohjelman Edit-valikosta löytyvällä **Network Editor**-työkalulla kannattaa muuttaa oman kotikoneen verkot samoiksi kuin koulussa. Silloin kopioidut virtuaalikoneet toimivat suoraan ilman asetusmuutoksia. Koulun verkot ilmenvät seuraavasta kuvasta:
+
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/VMWare-verkot/assets/24242044/8e09bc0d-9d66-407b-9b87-e3917ad58eae)
+
+Asetusten muuttaminen vaatii pääkäyttöikeudet paikalliseen koneeseen. 
+
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/VMWare-verkot/assets/24242044/83e02b0e-ad74-44cf-9ad8-5fcdd4ddcd2a)
+
+Ikkunasta näkyvät käytössä olevat verkot:
+
+* VMNet0 Bridged: virtuaalikone liittyy suoraan oikeaan lähiverkkoon. Jos siinä on DHCP-palvelin virtuaalikone saa siltä asetukset.
+* VMNet1 HostOnly: virtuaalikoneet voivat liikennöidä keskenään sekä todellisen tietokoneen kanssa, ei internet-yhteyttä
+* VMNet8 NAT: Kuten edellinen, mutta internet-yhteys NAT-palvelimen kautta, mahdollista myös määritella staattisia asetuksia (port forwarding)
+
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/VMWare-verkot/assets/24242044/52f30e19-442a-4548-b9f6-ca46177206f5)
+
+
+
+
